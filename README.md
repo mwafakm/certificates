@@ -155,6 +155,14 @@ Only completed, verifiable achievements are listed.
 > is featured at the top of this page.
 > **5 September 2026.**
 
+#### 🎙️ «من رصد البصمة الرقمية إلى الاستخبارات: تحويل الآثار الرقمية إلى قرارات أمنية»
+
+> Awareness lecture — **"From Digital Footprint Monitoring to Intelligence:
+> Turning Digital Traces into Security Decisions"** — attended at the
+> **FORTEX International Exhibition** (معرض فورتكس الدولي), alongside the
+> FORTIX Syria security & safety exhibition below.
+> **1 November 2026.**
+
 #### 🏛️ «الثقافة السيبرانية والسلامة الرقمية الحكومية»
 
 > Seminar on **cyber culture and government digital safety**, hosted by the
