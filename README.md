@@ -143,13 +143,43 @@ Only completed, verifiable achievements are listed.
 
 ---
 
-## 🏟️ Workshops & Summits
+## 🎤 Seminars, Lectures & Workshops
 
-> **Syria Cyber Shield Summit 2026** — attended the summit sessions and a
-> **PCI DSS compliance workshop**. **August 2026.**
+### 🎓 NAITS Lecture — «العنصر البشري في الأمن السيبراني»
 
-> **Modern Cyber Threats Seminar** — information-security seminar on emerging
-> threat vectors and defense strategies. **July 2026.**
+> **"The Human Element in Cybersecurity"** (العنصر البشري في الأمن السيبراني) —
+> a 15-hour course by lecturer **Omar Salam**, delivered remotely by the
+> **National Authority for IT Services (NAITS)**. The attendance certificate
+> is featured at the top of this page.
+> **5 September 2026.**
+
+---
+
+### 🤖 Edge AI — «الذكاء الاصطناعي على الحافة»
+
+<div align="center">
+<img src="images/edge-ai.svg" alt="Edge AI attendance certificate — Rushd Foundation" width="72%"/>
+</div>
+
+> **Attendance certificate** from **مؤسسة رشد للتنمية الاجتماعية**
+> (Rushd Foundation for Social Development) for completing the
+> **"Artificial Intelligence on the Edge [Edge AI]"** course
+> (الذكاء الاصطناعي على الحافة).
+> **Issued: 15 September 2026.**
+
+---
+
+### 🏟️ Syria Cyber Shield Summit 2026
+
+> Attended the summit sessions and a hands-on **PCI DSS compliance
+> workshop**. **August 2026.**
+
+---
+
+### 🛡️ Modern Cyber Threats Seminar
+
+> Information-security seminar on emerging threat vectors and defense
+> strategies. **July 2026.**
 
 ---
 
