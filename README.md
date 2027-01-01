@@ -145,7 +145,9 @@ Only completed, verifiable achievements are listed.
 
 ## 🎤 Seminars, Lectures & Workshops
 
-### 🎓 NAITS Lecture — «العنصر البشري في الأمن السيبراني»
+### 🎙️ Seminars & Lectures — ندوات ومحاضرات
+
+#### 🎓 NAITS Lecture — «العنصر البشري في الأمن السيبراني»
 
 > **"The Human Element in Cybersecurity"** (العنصر البشري في الأمن السيبراني) —
 > a 15-hour course by lecturer **Omar Salam**, delivered remotely by the
@@ -153,9 +155,44 @@ Only completed, verifiable achievements are listed.
 > is featured at the top of this page.
 > **5 September 2026.**
 
+#### 🏛️ «الثقافة السيبرانية والسلامة الرقمية الحكومية»
+
+> Seminar on **cyber culture and government digital safety**, hosted by the
+> **Ministry of Administrative Development — Capacity Building Directorate**
+> (وزارة التنمية الإدارية، إدارة بناء القدرات).
+> **2 November 2026.**
+
+#### 🛡️ «أمن المعلومات في مواجهة التهديدات السيبرانية الحديثة»
+
+> Seminar on **information security against modern cyber threats**, hosted by
+> the **Capacity Building Directorate, Ministry of Administrative Development**
+> (إدارة بناء القدرات في وزارة التنمية الإدارية).
+> **29 July 2026.**
+
+#### 🛡️ Modern Cyber Threats Seminar
+
+> Information-security seminar on emerging threat vectors and defense
+> strategies. **July 2026.**
+
 ---
 
-### 🤖 Edge AI — «الذكاء الاصطناعي على الحافة»
+### 🏛️ Exhibitions — معارض
+
+#### 🛡️ FORTIX Syria 2026
+
+> Attended **FORTIX Syria**, the traditional security and safety exhibition —
+> physical-security and safety technologies and solutions. **2026.**
+
+#### 💡 TEXPO 2026 — المعرض الدولي للتكنولوجيا والابتكار
+
+> Attended **TEXPO**, the International Technology & Innovation Exhibition —
+> emerging technology, innovation showcases and industry exhibitors. **2026.**
+
+---
+
+### 🛠️ Workshops — ورش عمل
+
+#### 🤖 Edge AI — «الذكاء الاصطناعي على الحافة»
 
 <div align="center">
 <img src="images/edge-ai.svg" alt="Edge AI attendance certificate — Rushd Foundation" width="72%"/>
@@ -167,19 +204,10 @@ Only completed, verifiable achievements are listed.
 > (الذكاء الاصطناعي على الحافة).
 > **Issued: 15 September 2026.**
 
----
-
-### 🏟️ Syria Cyber Shield Summit 2026
+#### 🏟️ Syria Cyber Shield Summit 2026
 
 > Attended the summit sessions and a hands-on **PCI DSS compliance
 > workshop**. **August 2026.**
-
----
-
-### 🛡️ Modern Cyber Threats Seminar
-
-> Information-security seminar on emerging threat vectors and defense
-> strategies. **July 2026.**
 
 ---
 
